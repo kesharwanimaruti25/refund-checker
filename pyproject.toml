@@ -1,0 +1,12 @@
+[project]
+name = "chai-corner-refund"
+version = "0.1.0"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+tui = ["textual==8.2.8"]
+dev = ["pytest==9.2.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
